@@ -115,10 +115,6 @@ Enter choice:
 
 ## 📸 Screenshots
 
-Add screenshots of the application running successfully here.
-
-<!-- Replace these paths with your actual screenshots -->
-
 ![Library Menu](screenshots/menu.png)
 
 ![Library Catalog](screenshots/catalog.png)
